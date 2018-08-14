@@ -11,4 +11,4 @@ Personal goals
 * Learn how to be a programmer using Javascript ES6. (I'm not a professional programmer and haven't programmed in 15 years)
 * Test web performance. How good framerate, how many objects on the screen, how much dynamic functionality can be used.
 * Challenge my idea of object orientation software patterns
-* Use lots of university level mathematics and physics
+* Use as much university level mathematics and physics as I can
