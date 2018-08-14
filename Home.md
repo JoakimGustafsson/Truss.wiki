@@ -3,7 +3,7 @@ Welcome to the Truss wiki!
 This is Javascript project for a 2D physics engine with a simple shared creation world 
 
 Purpose
-* Building a platform for an uncontrolled [[shared 2D world]].
+* Building a platform for an [[uncontrolled]] [[shared 2D world]].
 * [[Independent]]. Just Javascript. No libraries, no plugins. Nothing but the code in the repository.
 * Be able to run on [[any device]] with an ES6 web browser.
 
