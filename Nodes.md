@@ -2,8 +2,8 @@ A node represent a position in 2D space.
 
 
 Parameters:
-X position (the position to the right of the Origin)
-Y Position (The position below the Origin)
+X position (the position to the right of the Origin).
+Y Position (The position below the Origin).
 [[Labels]] (By adding labels it is possible for other things to reference this node and change the nodes behavior.)
 
 
