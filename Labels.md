@@ -1,1 +1,1 @@
-Labels are words that are added to a [[Node||Nodes]] or [[Tensor]]
+Labels are words that are added to a [[Node|Nodes]] or [[Tensor]]
