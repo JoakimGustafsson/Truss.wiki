@@ -1,0 +1,15 @@
+A tensor represent a connection between two [[Nodes]].
+A tensors base behaviour is most often to transmit [[force]] in some sense.
+
+
+Parameters:
+* Start node - the node the tensor starts from
+* End node - the node the tensor ends in
+* [[Labels]] (By adding labels it is possible for other things to reference this tensor and change its behavior.)
+
+
+Common node labels:
+* spring - makes the tensor act like a classical 'physics' spring. Push the nodes apart if they are too kloas and pull them together if they are too far apart.
+* pullspring- makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.
+* field- a force field between two nodes are inversely proportional to the square of the distance
+* absorber - acts like a dampener between two nodes. as opposed to many other tensor types, that base the force on the distance between the nodes, the absorber instead base the force on the relative difference in speed between the nodes. In other words, if they move fast towards or away from each other, the absorber generates a force that tries to slow their relative speed down.
