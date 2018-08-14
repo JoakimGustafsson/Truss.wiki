@@ -10,4 +10,4 @@ Parameters:
 Common node labels:
 * moveable - this node moves when subject to force (through a tensor)
 * angle - this node has a specific angle that can change when subject to torque (through a tensor)
-* truss - this node can be 'entered' and contain its own (subtruss
+* truss - this node can be 'entered' and contain its own (sub)truss
