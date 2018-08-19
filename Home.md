@@ -4,7 +4,7 @@ This is Javascript project for a [[2D physics engine]] with a simple shared crea
 
 Purpose
 * Building a platform for an [[uncontrolled]] [[shared 2D world]].
-* [[Independent]]. Just Javascript. No libraries, no plugins. Nothing but the code in the repository.
+* Client code [[independent]]. Just Javascript. No libraries, no plugins. Nothing but the code in the repository.
 * Be able to run on [[any device]] with an ES6 web browser.
 
 Personal goals
