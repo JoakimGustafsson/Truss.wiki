@@ -15,22 +15,29 @@ The javascript 'this' keyword will reference the object containing the label, ie
 Position script:
 
 `(truss, time, graphicDebugLevel = 0) => {`
+
 `  let view=truss.view;`
+
 `  view.context.strokeStyle = 'red';`
 
 `  this.highLight(view.context);`
 
 `  if (view.inside(this.getPosition())) {`
-					view.context.lineWidth = 2;
-					view.context.beginPath();
-					view.drawCircle(this.getPosition(), .5);
-					view.drawLine(Vector.subtractVectors(this.getPosition(), new Position(0, 0.5)),
-						Vector.addVectors(this.getPosition(), new Position(0, 0.5)));
-					view.drawLine(Vector.subtractVectors(this.getPosition(), new Position(0.5, 0)),
-						Vector.addVectors(this.getPosition(), new Position(0.5, 0)));
-					view.context.stroke();
-				}
-				return 1; // blocks all other drawing of this node.
-			}`
+
+`					view.context.lineWidth = 2;`
+
+`					view.context.beginPath();`
+
+`					view.drawCircle(this.getPosition(), .5);`
+					`view.drawLine(Vector.subtractVectors(this.getPosition(), new Position(0, 0.5)), Vector.addVectors(this.getPosition(), new Position(0, 0.5)));`
+					`view.drawLine(Vector.subtractVectors(this.getPosition(), new Position(0.5, 0)), Vector.addVectors(this.getPosition(), new Position(0.5, 0))); `
+
+`					view.context.stroke();`
+
+`				}`
+
+`				return 1; // blocks all other drawing of this node.`
+
+`			}`
 
 This will force the node to move up and down around position (5, 10).
