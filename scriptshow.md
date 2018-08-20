@@ -16,7 +16,6 @@ Position script:
 
 `(truss, time, graphicDebugLevel = 0) => {
 
-
   let view=truss.view;
   view.context.strokeStyle = 'red';
   this.highLight(view.context);
