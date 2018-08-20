@@ -11,4 +11,5 @@ The javascript 'this' keyword will reference the object containing the label, ie
 ***
 ## Example
 Position script:
+
 `(time) => {return new Position(5, Math.sin(time*5)+10);}`
