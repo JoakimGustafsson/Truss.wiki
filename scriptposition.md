@@ -13,3 +13,5 @@ The javascript 'this' keyword will reference the object containing the label, ie
 Position script:
 
 `(time) => {return new Position(5, Math.sin(time*5)+10);}`
+
+This will force the node to move up and down around position (5, 10).
