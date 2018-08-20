@@ -13,9 +13,7 @@ The javascript 'this' keyword will reference the object containing the label, ie
 ***
 ## Example
 Position script:
-`test`
-
-`(truss, time, graphicDebugLevel = 0) => {
+`(truss, time, graphicDebugLevel = 0) => {`
 
   let view=truss.view;
 
