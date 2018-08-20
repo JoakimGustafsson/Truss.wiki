@@ -28,7 +28,7 @@ Position script:
 
 `					view.context.beginPath();`
 
-`					view.drawCircle(this.getPosition(), .5);`
+`					view.drawCircle(this.getPosition(), 0.5);`
 					`view.drawLine(Vector.subtractVectors(this.getPosition(), new Position(0, 0.5)), Vector.addVectors(this.getPosition(), new Position(0, 0.5)));`
 					`view.drawLine(Vector.subtractVectors(this.getPosition(), new Position(0.5, 0)), Vector.addVectors(this.getPosition(), new Position(0.5, 0))); `
 
@@ -40,4 +40,4 @@ Position script:
 
 `			}`
 
-This will force the node to move up and down around position (5, 10).
+This will draw a red circle with a plus inside.
