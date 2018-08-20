@@ -8,7 +8,7 @@ Parameters:
 * [[Labels]] (By adding labels it is possible for other things to reference this tensor and change its behavior.)
 
 
-Common node labels:
+Common tensor labels:
 * spring - makes the tensor act like a classical 'physics' spring. Push the nodes apart if they are too kloas and pull them together if they are too far apart.
 * pullspring- makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.
 * field- a force field between two nodes are inversely proportional to the square of the distance
