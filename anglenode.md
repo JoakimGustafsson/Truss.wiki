@@ -20,3 +20,5 @@ NOTE: All angles are specified in radians. This will probably be changed to degr
 Explaining the other properties:
 * turnrate - the currents speed at which the node rotates. 
 * rotational friction - How much node rotation bleed of does the joint have. A value of one means no bleed of - a single node with no influence will just keep rotating. A value of 0 means instant bleed of - the node will not rotate at all.
+
+[[Example of four connected nodes based on angles to stay square]]
