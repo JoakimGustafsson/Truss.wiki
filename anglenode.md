@@ -1,2 +1,17 @@
-Using angles
+# Using angles
 
+A normal node lets all connecting tensors rotate around the node freely.
+
+Sometimes, for varying reasons, it is desirable to let the joint act as a spring itself. Attempting to let the angle between incoming tensors have a specified angle between them.
+
+Doing this in the truss framework has several stages: 
+1. The node must have the anglenode label which adds the properties 'angle', 'torque constant' and 'rotational friction'
+2. The incoming tensors that should abide by this behaviour need to have the 'angletensor' label, which adds the 'start angle' and 'end angle' properties.
+
+Explaining the properties:
+* angle - The current angle of the joint. This is the angle all connecting 'angletensor's should relate to. The current angle will constantly change depending on the torque applied by all connected 'angletensor's and the nodes own mass. 
+* start angle - Specifies the ideal (rest) angle between the start-nodes current angle and the the 'angletensor' 
+* end angle - Specifies the ideal (rest) angle between the end-nodes current angle and the the 'angletensor'
+* torque constant - Describes how stiff is the imaginary spring inside the joint is. In other words how fast is the torque ramped up when the node angle and the incoming 'angletensors' current angle differs from its start (or end) angle property 
+
+NOTE: All angles are specified in radians. This will probably be changed to degrees later.
