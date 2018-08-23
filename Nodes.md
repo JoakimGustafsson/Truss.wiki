@@ -14,4 +14,4 @@ Common node labels:
 * selector
 * [[scriptposition]] - this forces the position of the node to be the javascript returned Position object
 * [[scriptshow]] - this overrides the normal drawing of the node with your own javascript
-* [[anglenode]] - This node acts as a sort of stiff joint that tries to keep the [[anglenode||angletensor]] labled tensors at constant angle depending on its torque constant.
+* [[anglenode]] - This node acts as a sort of stiff joint that tries to keep the [[anglenode|angletensor]] labled tensors at constant angle depending on its torque constant.
