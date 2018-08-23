@@ -1,4 +1,4 @@
-A node represent a position in 2D space.
+A node represent a position in 2D space. All tensors must be connected to a start and an end node.
 
 
 Parameters:
