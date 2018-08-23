@@ -7,4 +7,8 @@ Seen from the outside, it is just another ordinary node, but when triggered, for
 
 Currently the top truss node needs to be programatically created:
 
-`new Node(world, undefined, 'truss', {'name': 'MainNode', 'localPosition': new Position(0, 0), 'scale': new Vector(30, 35), 'framerate': 1 / 60);`
+`let trussnode = new Node([[world|universe]], undefined, 'truss', {'name': 'MainNode', 'localPosition': new Position(0, 0), 'scale': new Vector(30, 35), 'framerate': 1 / 60);`
+
+If you want to be able to select and edit nodes and tensors inside the truss, a selector node needs to be added:
+
+`trussnode.selector = new Node(this.world, this, 'selector', {'name': 'Selector '});`
