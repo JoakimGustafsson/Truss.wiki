@@ -1,3 +1,7 @@
+See [[editnode]] for more details about angle handling.
+
+The example bellow model a square (top, left, bottom right) where left and right node have angle constraints.
+
 
 		let top = new Node(this.world, this, 'moveable', {
 			'name': 'top',
