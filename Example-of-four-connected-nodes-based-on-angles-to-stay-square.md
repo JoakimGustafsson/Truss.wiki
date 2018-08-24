@@ -1,4 +1,4 @@
-See [[editnode]] for more details about angle handling.
+See [[anglenode]] for more details about angle handling.
 
 The example below model a square (top, left, bottom right) where left and right node have angle constraints:
 
