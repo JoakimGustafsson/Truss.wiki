@@ -1,5 +1,7 @@
 See [[anglenode]] for more details about angle handling.
 
+TODO: change this example since torque constant has been moved from node to tensor
+
 The example below model a square (top, left, bottom right) where left and right node have angle constraints:
 
 
