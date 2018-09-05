@@ -10,8 +10,7 @@ Doing this in the truss framework has several stages:
 
 Explaining the most important properties:
 * angle - The current angle of the joint. This is the angle all connecting 'angletensor's should relate to. The current angle will constantly change depending on the torque applied by all connected 'angletensor's and the nodes own mass. 
-* start angle - Specifies the ideal (rest) angle between the start-nodes current angle and the the 'angletensor' 
-* end angle - Specifies the ideal (rest) angle between the end-nodes current angle and the the 'angletensor'
+* start/end angle - Specifies the ideal (rest) angle between the start/end-nodes current angle and the the 'angletensor' 
 * start/end torque constant - Describes how stiff is the imaginary spring inside the joint is at the start or end node. In other words how fast is the torque ramped up when the node angle and the incoming 'angletensors' current angle differs from its start (or end) angle property 
 
 NOTE: All angles are specified in radians. This will probably be changed to degrees later.
