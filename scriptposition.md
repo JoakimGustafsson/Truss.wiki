@@ -3,8 +3,8 @@
 When this label is added to a node, the Position script property is added.
 The content of this should be a javascript function returning the exact position of the node at a given timepoint.
 
-The function must be in arrow form and has the following arguments
-time : number representing the time from the truss creation
+The function must be in arrow form and has the following argument
+* time : number representing the time from the truss creation
 
 The javascript 'this' keyword will reference the object containing the label, ie the node. 
 
