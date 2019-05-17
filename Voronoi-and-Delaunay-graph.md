@@ -12,7 +12,7 @@ These edge tensors constitutes the cells limits. They connect two cell nodes.
 
 The cell edge tensors must have the 'celledge' label. This adds the 'startSeed' and 'endSeed' property.
 
-## Cell node
-The cell nodes are the endpoints of the cell edges, marking the boundary of a cell, surrounding a seed.
+## Vertex
+The vertices are the endpoints of the cell edges, marking the boundary of a cell, surrounding a seed.
 
-The cell node must have the 'cellnode' label. 
+The cell node must have the 'vertex' label. 
