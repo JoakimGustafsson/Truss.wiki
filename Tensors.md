@@ -6,8 +6,8 @@ Parameters:
 * Start node - the node the tensor starts from
 * End node - the node the tensor ends in
 * [[Labels]] By adding labels it is possible 
-**for other things to reference this tensor and
-**change its behavior.
+- for other things to reference this tensor and
+** change its behavior.
 
 
 <table style="width:100%">
