@@ -16,7 +16,7 @@ Common tensor labels:
 * [[angletensor|anglenode]] - This tensor reacts to [[anglenode]] labled nodes and ad attempts to stay at constant angle from the other angletensor marked tensor acting on the same node.
 
 
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Label</th>
     <th>Properties</th> 
@@ -32,4 +32,24 @@ Common tensor labels:
     <td>equilibriumlength, constant</td> 
     <td>makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.</td>
   </tr>
-</table>`
+  <tr>
+    <td>field</td>
+    <td>equilibriumlength, constant</td> 
+    <td>makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.</td>
+  </tr>
+  <tr>
+    <td>absorber</td>
+    <td>equilibriumlength, constant</td> 
+    <td>makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.</td>
+  </tr>
+  <tr>
+    <td>[[angletensor|anglenode]]</td>
+    <td>equilibriumlength, constant</td> 
+    <td>makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.</td>
+  </tr>
+  <tr>
+    <td>impulsespring</td>
+    <td>nodes:size</td> 
+    <td>makes the tensor act like a rubber band. As long as it is stretched it pulls the nodes togther, but if they are closer than the relaxed length of the band, it does nothing.</td>
+  </tr>
+</table>
