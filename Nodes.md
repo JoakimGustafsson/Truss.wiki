@@ -21,28 +21,28 @@ Common node labels:
   </tr>
   <tr>
     <td>moveable</td>
-    <td>c</td> 
+    <td>mass, nodefriction</td> 
     <td>this node moves when subject to force (through a tensor)</td>
   </tr>
   <tr>
     <td>[[truss|Truss node]]</td>
-    <td>constant</td> 
+    <td>screensize, worldsize, offset, lockedratio, timemultiplier</td> 
     <td>this node can be 'entered' and contain its own (sub)truss. Each node points to its parent truss node.</td>
   </tr>
   <tr>
     <td>selector</td>
-    <td>constant</td> 
+    <td></td> 
     <td>selector - the node that follows the cursor and is used to select other nodes or tensors for editing purposes.</td>
   </tr>
 
   <tr>
     <td>[[scriptposition]]</td>
-    <td>constant</td> 
+    <td>positionscript</td> 
     <td>this forces the position of the node to be the javascript returned Position object</td>
   </tr>
  <tr>
     <td>[[scriptshow]]</td>
-    <td>constant</td> 
+    <td>showscript</td> 
     <td>this overrides the normal drawing of the node with your own javascript</td>
   </tr>
  <tr>
@@ -57,28 +57,28 @@ Common node labels:
   </tr>
  <tr>
     <td>button</td>
-    <td></td> 
+    <td>buttonscript</td> 
     <td></td>
   </tr>
  <tr>
     <td>debug</td>
     <td></td> 
-    <td></td>
+    <td>This node acts as a sensor that will fill in values in the debug window</td>
   </tr>
  <tr>
     <td>center</td>
     <td></td> 
-    <td></td>
+    <td>if this label is set, the view will always be centered on this node</td>
   </tr>
  <tr>
     <td>keysensor</td>
-    <td></td> 
-    <td></td>
+    <td>key, restposition </td> 
+    <td>The position of this node will depend on the keyes pressed on the keyboard</td>
   </tr>
  <tr>
     <td>gravitywell</td>
-    <td></td> 
-    <td></td>
+    <td>constant, mass, name</td> 
+    <td>This will be the center of gravity when using the gravity button to automattically add a gravity fields</td>
   </tr>
  <tr>
     <td>picture</td>
@@ -88,16 +88,21 @@ Common node labels:
  <tr>
     <td>sensor</td>
     <td></td> 
-    <td></td>
+    <td>abstract label for all nodes triggered in the sensor phase</td>
   </tr>
  <tr>
     <td>velocitynode</td>
-    <td></td> 
-    <td></td>
+    <td>velocity</td> 
+    <td>displays the velocity in the editing window</td>
+  </tr>
+ <tr>
+    <td>collide</td>
+    <td>collisionlabel</td> 
+    <td>this node will collide with tensors containing the collisionlabel</td>
   </tr>
  <tr>
     <td>hardball</td>
     <td>elasticModulus</td> 
-    <td>A node that</td>
+    <td>A node that bounces with other nodes on the same tensor when they touch, the 'hardness' depends on the elasticModulus</td>
   </tr>
 </table>
