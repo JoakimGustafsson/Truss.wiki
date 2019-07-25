@@ -1,11 +1,6 @@
 A node represent a position in 2D space. All tensors must be connected to a start and an end node.
 
-
-Parameters:
-* X position (the position to the right of the Origin).
-* Y Position (The position below the Origin).
 * [[Labels]] (By adding labels it is possible for other things to reference this node and change the nodes behavior.)
-
 
 Common node labels:
 <table style="width:100%">
@@ -17,7 +12,7 @@ Common node labels:
   <tr>
     <td>node</td>
     <td>position(x,y), name, visibility, size, color</td> 
-    <td>The base label for all nodes</td>
+    <td>The base label for all nodes, giving the node the most important properties such as position and name</td>
   </tr>
   <tr>
     <td>moveable</td>
