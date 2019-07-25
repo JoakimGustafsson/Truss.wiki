@@ -16,8 +16,8 @@ Common node labels:
   </tr>
   <tr>
     <td>node</td>
-    <td>a, constant</td> 
-    <td>b</td>
+    <td>position(x,y), name, visibility, size, color</td> 
+    <td>the base label for all nodes</td>
   </tr>
   <tr>
     <td>moveable</td>
@@ -56,8 +56,48 @@ Common node labels:
     <td>This node acts as a sort of stiff joint that tries to keep the [[angletensor|anglenode]] labled tensors at constant angle depending on its torque constant.</td>
   </tr>
  <tr>
-    <td>hardnode</td>
-    <td>constant</td> 
-    <td>d</td>
+    <td>button</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>debug</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>center</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>keysensor</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>gravitywell</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>picture</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>sensor</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>velocitynode</td>
+    <td></td> 
+    <td></td>
+  </tr>
+ <tr>
+    <td>hardball</td>
+    <td>elasticModulus</td> 
+    <td>A node that</td>
   </tr>
 </table>
