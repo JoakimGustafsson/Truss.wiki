@@ -8,15 +8,6 @@ Parameters:
 
 
 Common node labels:
-* moveable - this node moves when subject to force (through a tensor)
-* angle - this node has a specific angle that can change when subject to torque (through a tensor)
-* [[truss|Truss node]] - this node can be 'entered' and contain its own (sub)truss. Each node points to its parent truss node.
-* selector - the node that follows the cursor and is used to select other nodes or tensors for editing purposes.
-* [[scriptposition]] - this forces the position of the node to be the javascript returned Position object
-* [[scriptshow]] - this overrides the normal drawing of the node with your own javascript
-* [[anglenode]] - This node acts as a sort of stiff joint that tries to keep the [[angletensor|anglenode]] labled tensors at constant angle depending on its torque constant.
-
-
 <table style="width:100%">
   <tr>
     <th>Label</th>
