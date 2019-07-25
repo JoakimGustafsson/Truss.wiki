@@ -29,12 +29,38 @@ Common node labels:
     <td>b</td>
   </tr>
   <tr>
-    <td>a</td>
+    <td>moveable</td>
     <td>c</td> 
     <td>b.</td>
   </tr>
   <tr>
-    <td>field</td>
+    <td>truss</td>
+    <td>constant</td> 
+    <td>d</td>
+  </tr>
+  <tr>
+    <td>selector</td>
+    <td>constant</td> 
+    <td>d</td>
+  </tr>
+
+  <tr>
+    <td>scriptposition</td>
+    <td>constant</td> 
+    <td>d</td>
+  </tr>
+ <tr>
+    <td>scriptshow</td>
+    <td>constant</td> 
+    <td>d</td>
+  </tr>
+ <tr>
+    <td>anglenode</td>
+    <td>constant</td> 
+    <td>d</td>
+  </tr>
+ <tr>
+    <td>hardnode</td>
     <td>constant</td> 
     <td>d</td>
   </tr>
