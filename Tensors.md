@@ -55,7 +55,7 @@ Parameters:
   <tr>
     <td>rubberbounceactuator</td>
     <td></td> 
-    <td>This label governs how a collision should be handled. In this case it means that the tensor behaves as a rubberband. It tries to push back the node. This is a very complex behaviour and it can handle multiple node collisions at once.
+    <td>This label governs how [[collisions|Collision handling]] should be handled. In this case it means that the tensor behaves as a rubberband. It tries to push back the node. This is a very complex behaviour and it can handle multiple node collisions at once.
 A known weaknes is how the tensor behaves when the breaking node is close to the ends of the tensor or even beyond it. It is suggested to experiment with this and get to know the peculiarities.
 Another comment is that while the tensor is broken, the label 'bouncetensormanagement' will be temporarily added.
 </td>
