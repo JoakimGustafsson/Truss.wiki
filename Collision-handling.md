@@ -10,6 +10,7 @@ On the actual node that should be considered for collision, only a custom label 
 
 Example
 `new Tensor(end2, end, 'spring **rubberbounceactuator** **collide**',`
+`new Tensor(end2, end, 'spring **rubberbounceactuator** **collide**',`
 `	{`
 `	'name': 'bottom',`
 				'constant': 10,
