@@ -9,9 +9,9 @@ The second label determines how a collision is handled. The 'rubberbounceactuato
 On the actual node that should be considered for collision, only a custom label (the same name as the content of the 'collisionLabel' on the tensor) needs to be added.
 
 Example
-`new Tensor(end2, end, 'spring **rubberbounceactuator** **collide**',
-			{
-				'name': 'bottom',
+`new Tensor(end2, end, 'spring **rubberbounceactuator** **collide**',`
+`	{`
+`	'name': 'bottom',`
 				'constant': 10,
 				'**collisionLabel**': '**bounce**',
 				'equilibriumLength': 0.1,
