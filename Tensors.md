@@ -46,4 +46,11 @@ Parameters:
     <td>nodes:size, nodes:elasticModulus</td> 
     <td>This tensor type is used to prevent the end nodes from colliding by using the two endnodes sizes to see when the tensor is so short that they toch each other, then the nodes' elesticModulus is used to push them apart</td>
   </tr>
+  <tr>
+    <td>collide</td>
+    <td>collisionLabel</td> 
+    <td>The tensors with this label will check collisions with nodes having the label given by the 'collisionLabel' property. If a collision is detected, another behaviour must be present to determine how to handle it. Here is a list of behaviours that does that: 
+* rubberbounceactuator
+</td>
+  </tr>
 </table>
