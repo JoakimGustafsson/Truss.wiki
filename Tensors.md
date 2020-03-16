@@ -49,7 +49,7 @@ Parameters:
   <tr>
     <td>collide</td>
     <td>collisionLabel</td> 
-    <td>The tensors with this label will check collisions with nodes having the label given by the 'collisionLabel' property. If a collision is detected, another behaviour must be present to determine how to handle it. Here is a list of behaviours that does that: [rubberbounceactuator, ...]
+    <td>The tensors with this label will check [[collisions|Collision handling]] with nodes having the label given by the 'collisionLabel' property. If a collision is detected, another behaviour must be present to determine how to handle it. Here is a list of behaviours that does that: [rubberbounceactuator, ...]
 
 </td>
   <tr>
