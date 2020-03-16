@@ -12,19 +12,18 @@ Example
 
 
 
-new Tensor(end2, end, 'spring rubberbounceactuator collide',
-	{
-
-`	'name': 'bottom',`
+        new Tensor(end2, end, 'spring rubberbounceactuator collide',
+				{
+				'name': 'bottom',
 				'constant': 10,
-				'**collisionLabel**': '**bounce**',
-				'equilibriumLength': 0.1,
-			});`
-new Node(this.world, this.parentTrussNode, '**bounce** moveable', 
+				'collisionLabel': '**bounce**',
+				'equilibriumLength': 0.1
+				});
+        new Node(this.world, this.parentTrussNode, '**bounce** moveable', 
                         {
 				'name': 'ball'
 				'mass': 1,
 				'size': 0.02,
 				'localPosition': new Position(2, 3),
-				'velocityLoss': 1,
+				'velocityLoss': 1
 			})
