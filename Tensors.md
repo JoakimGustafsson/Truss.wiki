@@ -49,9 +49,14 @@ Parameters:
   <tr>
     <td>collide</td>
     <td>collisionLabel</td> 
-    <td>The tensors with this label will check collisions with nodes having the label given by the 'collisionLabel' property. If a collision is detected, another behaviour must be present to determine how to handle it. Here is a list of behaviours that does that: 
-* rubberbounceactuator
-* b
+    <td>The tensors with this label will check collisions with nodes having the label given by the 'collisionLabel' property. If a collision is detected, another behaviour must be present to determine how to handle it. Here is a list of behaviours that does that: [rubberbounceactuator, ...]
+
+</td>
+  <tr>
+    <td>rubberbounceactuator</td>
+    <td></td> 
+    <td>This label governs how a collision should be handled. In this case it means that the tensor behaves as a rubberband. It tries to push back the node. This is a very complex behaviour and it can handle multiple node collisions at once.
+A known weaknes is how the tensor behaves when the breaking node is close to the ends of the tensor or even beyond it. It is suggested to experiment with this and get to know the peculiarities.
 </td>
   </tr>
 </table>
