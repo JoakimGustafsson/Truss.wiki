@@ -85,11 +85,6 @@ Common node labels:
     <td>Displays the velocity in the editing window</td>
   </tr>
  <tr>
-    <td>collide</td>
-    <td>collisionlabel</td> 
-    <td>This node will collide with tensors containing the collisionlabel</td>
-  </tr>
- <tr>
     <td>hardball</td>
     <td>elasticModulus</td> 
     <td>A node that bounces with other nodes on the same tensor when they touch, the 'hardness' depends on the elasticModulus</td>
