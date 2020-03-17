@@ -12,14 +12,14 @@ Example
 
 
 
-        new Tensor(startNode, endNode, 'spring collide rubberbounceactuator', {
+new Tensor(startNode, endNode, 'spring collide rubberbounceactuator', {
 		'name': 'abc',
 		'constant': 10,
 		'collisionLabel': 'bounce',
 		'equilibriumLength': 0.1
 	});
 
-        new Node(this.world, this.parentTrussNode, 'bounce moveable', {
+new Node(this.world, this.parentTrussNode, 'bounce moveable', {
 		'name': 'ball'
 		'mass': 1,
 		'localPosition': new Position(2, 3),
