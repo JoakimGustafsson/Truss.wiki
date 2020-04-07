@@ -1,6 +1,6 @@
 Fast edit is a mode that simplifies fast construction and editing of a truss.
 
-`<table style="width:100%">
+<table style="width:100%">
   <tr>
     <th>Key</th>
     <th>Function</th>
