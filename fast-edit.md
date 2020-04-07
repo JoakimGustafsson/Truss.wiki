@@ -14,7 +14,15 @@ Fast edit is a mode that simplifies fast construction and editing of a truss.
     <th>Create a new tensor</th>
 </tr>
   <tr>
-    <th>d</th>
+    <th>d del backspace</th>
     <th>Delete the selected object</th>
+</tr>
+  <tr>
+    <th>c</th>
+    <th>TODO: Clone selected node</th>
+</tr>
+  <tr>
+    <th>p</th>
+    <th>TODO: copy properties from object</th>
 </tr>
 </table>
